@@ -10,7 +10,7 @@
   "endTime" : "08:20",
   "additionalInfo" : "[{\"route\":\"104\",\"boardStation\":\"Депо\",\"boardTime\":\"4:45\",\"unboardStation\":\"МС-18 ПЪТ 2\",\"unboardTime\":\"05:09\",\"distance\":\"3,95\"},{\"route\":\"116\",\"boardStation\":\"МС-18 ПЪТ 1\",\"boardTime\":\"05:18\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"06:13\",\"distance\":\"25,17\"},{\"route\":\"117\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"06:55\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"08:06\",\"distance\":\"29,12\"}]",
   "workDuration" : "4:35",
-  "distance" : "#VALUE!",
+  "distance" : "58,24",
   "isHoliday" : false
 }, {
   "id" : 2,
@@ -24,7 +24,7 @@
   "endTime" : "08:35",
   "additionalInfo" : "[{\"route\":\"106\",\"boardStation\":\"Депо\",\"boardTime\":\"4:55\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"06:22\",\"distance\":\"29,12\"},{\"route\":\"105\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"07:13\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"08:19\",\"distance\":\"29,12\"}]",
   "workDuration" : "4:40",
-  "distance" : "#VALUE!",
+  "distance" : "58,24",
   "isHoliday" : false
 }, {
   "id" : 3,
@@ -276,7 +276,7 @@
   "endTime" : "18:40",
   "additionalInfo" : "[{\"route\":\"102\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"07:37\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"09:47\",\"distance\":\"58,24\"},{\"route\":\"116\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"10:43\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"12:55\",\"distance\":\"58,24\"},{\"route\":\"102\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"13:55\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"16:07\",\"distance\":\"58,24\"},{\"route\":\"116\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"17:22\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"18:30\",\"distance\":\"29,12\"}]",
   "workDuration" : "11:55",
-  "distance" : "#VALUE!",
+  "distance" : "203,84",
   "isHoliday" : false
 }, {
   "id" : 21,
@@ -290,7 +290,7 @@
   "endTime" : "18:35",
   "additionalInfo" : "[{\"route\":\"102\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"09:47\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"11:43\",\"distance\":\"50,34\"},{\"route\":\"116\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"12:55\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"15:07\",\"distance\":\"58,24\"},{\"route\":\"102\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"16:07\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"18:21\",\"distance\":\"58,24\"}]",
   "workDuration" : "9:50",
-  "distance" : "#VALUE!",
+  "distance" : "166,82",
   "isHoliday" : false
 }, {
   "id" : 22,
@@ -304,7 +304,7 @@
   "endTime" : "20:05",
   "additionalInfo" : "[{\"route\":\"113\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"09:27\",\"unboardStation\":\"Депо\",\"unboardTime\":\"10:45\",\"distance\":\"29,12\"},{\"route\":\"102\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"11:43\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"13:55\",\"distance\":\"58,24\"},{\"route\":\"116\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"15:07\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"17:22\",\"distance\":\"58,24\"},{\"route\":\"102\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"18:21\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"19:50\",\"distance\":\"37,02\"}]",
   "workDuration" : "11:40",
-  "distance" : "#VALUE!",
+  "distance" : "182,62",
   "isHoliday" : false
 }, {
   "id" : 23,
@@ -318,7 +318,7 @@
   "endTime" : "19:30",
   "additionalInfo" : "[{\"route\":\"100\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"08:39\",\"unboardStation\":\"Депо\",\"unboardTime\":\"09:55\",\"distance\":\"29,12\"},{\"route\":\"103\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"11:07\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"13:19\",\"distance\":\"58,24\"},{\"route\":\"105\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"14:37\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"16:51\",\"distance\":\"58,24\"},{\"route\":\"103\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"17:45\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"19:14\",\"distance\":\"37,02\"}]",
   "workDuration" : "11:50",
-  "distance" : "#VALUE!",
+  "distance" : "182,62",
   "isHoliday" : false
 }, {
   "id" : 24,
@@ -332,7 +332,7 @@
   "endTime" : "18:00",
   "additionalInfo" : "[{\"route\":\"103\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"09:15\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"11:07\",\"distance\":\"50,34\"},{\"route\":\"105\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"12:25\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"14:37\",\"distance\":\"58,24\"},{\"route\":\"103\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"15:31\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"17:45\",\"distance\":\"58.24\"}]",
   "workDuration" : "9:45",
-  "distance" : "#VALUE!",
+  "distance" : "166,82",
   "isHoliday" : false
 }, {
   "id" : 25,
@@ -346,7 +346,7 @@
   "endTime" : "18:40",
   "additionalInfo" : "[{\"route\":\"105\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"08:19\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"10:32\",\"distance\":\"58,24\"},{\"route\":\"117\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"11:45\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"13:57\",\"distance\":\"58,24\"},{\"route\":\"124\",\"boardStation\":\"Депо\",\"boardTime\":\"15:45\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"18:25\",\"distance\":\"58,24\"}]",
   "workDuration" : "11:20",
-  "distance" : "#VALUE!",
+  "distance" : "174,72",
   "isHoliday" : false
 }, {
   "id" : 26,
@@ -374,7 +374,7 @@
   "endTime" : "19:30",
   "additionalInfo" : "[{\"route\":\"101\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"08:50\",\"unboardStation\":\"Депо\",\"unboardTime\":\"10:30\",\"distance\":\"37,02\"},{\"route\":\"110\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"12:39\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"14:31\",\"distance\":\"50.34\"},{\"route\":\"108\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"15:19\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"16:25\",\"distance\":\"29.12\"},{\"route\":\"109\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"17:22\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"19:15\",\"distance\":\"50,34\"}]",
   "workDuration" : "11:40",
-  "distance" : "#VALUE!",
+  "distance" : "166,82",
   "isHoliday" : false
 }, {
   "id" : 28,
@@ -388,7 +388,7 @@
   "endTime" : "19:00",
   "additionalInfo" : "[{\"route\":\"112\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"09:38\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"11:55\",\"distance\":\"58,24\"},{\"route\":\"108\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"13:07\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"15:19\",\"distance\":\"58,24\"},{\"route\":\"125\",\"boardStation\":\"ДЕПО\",\"boardTime\":\"16:15\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"18:43\",\"distance\":\"59.24\"}]",
   "workDuration" : "10:20",
-  "distance" : "#VALUE!",
+  "distance" : "175,72",
   "isHoliday" : false
 }, {
   "id" : 29,
@@ -402,7 +402,7 @@
   "endTime" : "19:10",
   "additionalInfo" : "[{\"route\":\"117\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"08:06\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"09:32\",\"distance\":\"37,02\"},{\"route\":\"108\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"10:55\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"13:07\",\"distance\":\"58.24\"},{\"route\":\"110\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"14:31\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"15:37\",\"distance\":\"29.12\"},{\"route\":\"108\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"16:25\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"19:01\",\"distance\":\"66,14\"}]",
   "workDuration" : "12:00",
-  "distance" : "#VALUE!",
+  "distance" : "190,52",
   "isHoliday" : false
 }, {
   "id" : 30,
@@ -416,7 +416,7 @@
   "endTime" : "18:45",
   "additionalInfo" : "[{\"route\":\"117\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"09:32\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"11:45\",\"distance\":\"58,24\"},{\"route\":\"109\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"13:43\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"15:09\",\"distance\":\"37,02\"},{\"route\":\"123\",\"boardStation\":\"Депо\",\"boardTime\":\"16:05\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"18:34\",\"distance\":\"59.24\"}]",
   "workDuration" : "10:15",
-  "distance" : "#VALUE!",
+  "distance" : "154,50",
   "isHoliday" : false
 }, {
   "id" : 31,
@@ -430,7 +430,7 @@
   "endTime" : "18:25",
   "additionalInfo" : "[{\"route\":\"108\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"08:42\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"10:55\",\"distance\":\"58,24\"},{\"route\":\"112\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"11:55\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"14:07\",\"distance\":\"58,24\"},{\"route\":\"110\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"15:37\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"18:11\",\"distance\":\"66,14\"}]",
   "workDuration" : "10:45",
-  "distance" : "#VALUE!",
+  "distance" : "182,62",
   "isHoliday" : false
 }, {
   "id" : 32,
@@ -444,7 +444,7 @@
   "endTime" : "19:35",
   "additionalInfo" : "[{\"route\":\"111\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"08:47\",\"unboardStation\":\"Депо\",\"unboardTime\":\"11:15\",\"distance\":\"58,24\"},{\"route\":\"115\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"12:07\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"13:13\",\"distance\":\"29,12\"},{\"route\":\"112\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"14:07\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"16:41\",\"distance\":\"66,14\"},{\"route\":\"110\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"18:11\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"19:19\",\"distance\":\"29,12\"}]",
   "workDuration" : "11:50",
-  "distance" : "#VALUE!",
+  "distance" : "182,62",
   "isHoliday" : false
 }, {
   "id" : 33,
@@ -458,7 +458,7 @@
   "endTime" : "18:15",
   "additionalInfo" : "[{\"route\":\"116\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"08:51\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"10:43\",\"distance\":\"50,34\"},{\"route\":\"114\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"11:57\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"13:49\",\"distance\":\"50,34\"},{\"route\":\"115\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"15:25\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"18:02\",\"distance\":\"66,14\"}]",
   "workDuration" : "10:25",
-  "distance" : "#VALUE!",
+  "distance" : "166,82",
   "isHoliday" : false
 }, {
   "id" : 34,
@@ -472,7 +472,7 @@
   "endTime" : "17:35",
   "additionalInfo" : "[{\"route\":\"109\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"08:31\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"09:37\",\"distance\":\"29,12\"},{\"route\":\"110\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"10:27\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"12:39\",\"distance\":\"58,24\"},{\"route\":\"109\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"15:09\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"17:22\",\"distance\":\"58,24\"}]",
   "workDuration" : "10:05",
-  "distance" : "#VALUE!",
+  "distance" : "145,60",
   "isHoliday" : false
 }, {
   "id" : 35,
@@ -486,7 +486,7 @@
   "endTime" : "20:10",
   "additionalInfo" : "[{\"route\":\"109\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"09:37\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"11:31\",\"distance\":\"50,34\"},{\"route\":\"117\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"13:57\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"16:09\",\"distance\":\"58,24\"},{\"route\":\"114\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"17:09\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"19:24\",\"distance\":\"58,24\"}]",
   "workDuration" : "11:35",
-  "distance" : "#VALUE!",
+  "distance" : "166,82",
   "isHoliday" : false
 }, {
   "id" : 36,
@@ -500,7 +500,7 @@
   "endTime" : "20:10",
   "additionalInfo" : "[{\"route\":\"110\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"08:58\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"10:27\",\"distance\":\"37,02\"},{\"route\":\"109\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"11:31\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"13:43\",\"distance\":\"58,24\"},{\"route\":\"114\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"15:15\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"17:09\",\"distance\":\"50,34\"},{\"route\":\"115\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"18:02\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"19:55\",\"distance\":\"50,34\"}]",
   "workDuration" : "12:00",
-  "distance" : "#VALUE!",
+  "distance" : "195,94",
   "isHoliday" : false
 }, {
   "id" : 37,
@@ -514,7 +514,7 @@
   "endTime" : "18:30",
   "additionalInfo" : "[{\"route\":\"106\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"08:38\",\"unboardStation\":\"Депо\",\"unboardTime\":\"11:20\",\"distance\":\"66,14\"},{\"route\":\"119\",\"boardStation\":\"Депо\",\"boardTime\":\"15:55\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"18:16\",\"distance\":\"59,24\"}]",
   "workDuration" : "10:50",
-  "distance" : "#VALUE!",
+  "distance" : "125,38",
   "isHoliday" : false
 }, {
   "id" : 38,
@@ -528,7 +528,7 @@
   "endTime" : "19:10",
   "additionalInfo" : "[{\"route\":\"114\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"09:42\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"11:57\",\"distance\":\"58,24\"},{\"route\":\"115\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"13:13\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"15:25\",\"distance\":\"58,24\"},{\"route\":\"112\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"16:41\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"18:56\",\"distance\":\"58,24\"}]",
   "workDuration" : "10:30",
-  "distance" : "#VALUE!",
+  "distance" : "174,72",
   "isHoliday" : false
 }, {
   "id" : 39,
@@ -542,7 +542,7 @@
   "endTime" : "20:40",
   "additionalInfo" : "[{\"route\":\"115\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"09:52\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"12:07\",\"distance\":\"58,24\"},{\"route\":\"114\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"13:49\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"15:15\",\"distance\":\"37,02\"},{\"route\":\"117\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"16:09\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"18:25\",\"distance\":\"58,24\"},{\"route\":\"110\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"19:19\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"20:26\",\"distance\":\"29,12\"}]",
   "workDuration" : "11:50",
-  "distance" : "#VALUE!",
+  "distance" : "182,62",
   "isHoliday" : false
 }, {
   "id" : 40,
@@ -682,7 +682,7 @@
   "endTime" : "07:10",
   "additionalInfo" : "[{\"route\":\"125\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"20:13\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"21:23\",\"distance\":\"29,12\"},{\"route\":\"125\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"23:21\",\"unboardStation\":\"МС-02 ПЪТ 4\",\"unboardTime\":\"00:08\",\"distance\":\"18,51\"},{\"route\":\"101\",\"boardStation\":\"МС-02 ПЪТ 2\",\"boardTime\":\"04:59\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"06:55\",\"distance\":\"47,63\"}]",
   "workDuration" : "11:55",
-  "distance" : "#VALUE!",
+  "distance" : "95,26",
   "isHoliday" : false
 }, {
   "id" : 50,
@@ -696,7 +696,7 @@
   "endTime" : "6:50",
   "additionalInfo" : "[{\"route\":\"125\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"20:13\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"21:23\",\"distance\":\"29,12\"},{\"route\":\"125\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"23:21\",\"unboardStation\":\"МС-02 ПЪТ 4\",\"unboardTime\":\"00:08\",\"distance\":\"18,51\"},{\"route\":\"101\",\"boardStation\":\"МС-02 ПЪТ 2\",\"boardTime\":\"5:00\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"6:37\",\"distance\":\"39.73\"}]",
   "workDuration" : "11:35",
-  "distance" : "#VALUE!",
+  "distance" : "87,36",
   "isHoliday" : false
 }, {
   "id" : 51,
@@ -710,7 +710,7 @@
   "endTime" : "07:15",
   "additionalInfo" : "[{\"route\":\"116\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"20:45\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"22:22\",\"distance\":\"37,02\"},{\"route\":\"116\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"23:36\",\"unboardStation\":\"МС-02 ПЪТ 2\",\"unboardTime\":\"23:56\",\"distance\":\"10,61\"},{\"route\":\"103\",\"boardStation\":\"МС-02 ПЪТ 4\",\"boardTime\":\"05:08\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"07:01\",\"distance\":\"47,63\"}]",
   "workDuration" : "11:30",
-  "distance" : "#VALUE!",
+  "distance" : "95,26",
   "isHoliday" : false
 }, {
   "id" : 52,
@@ -724,7 +724,7 @@
   "endTime" : "7:15",
   "additionalInfo" : "[{\"route\":\"116\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"20:45\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"22:22\",\"distance\":\"37,02\"},{\"route\":\"116\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"23:36\",\"unboardStation\":\"МС-02 ПЪТ 2\",\"unboardTime\":\"23:56\",\"distance\":\"10,61\"},{\"route\":\"110\",\"boardStation\":\"МС-02 ПЪТ 2\",\"boardTime\":\"4:30\",\"unboardStation\":\"МС-18 ПЪТ 2\",\"unboardTime\":\"5:22\",\"distance\":\"14.56\"},{\"route\":\"109\",\"boardStation\":\"МС-18 ПЪТ 1\",\"boardTime\":\"5:24\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"6:52\",\"distance\":\"33.07\"}]",
   "workDuration" : "11:30",
-  "distance" : "#VALUE!",
+  "distance" : "95,26",
   "isHoliday" : false
 }, {
   "id" : 53,
@@ -764,9 +764,9 @@
   "unboardStation" : "МС-14 ПЪТ 1",
   "unboardTime" : "07:13",
   "endTime" : "07:30",
-  "additionalInfo" : "[{\"route\":\"105\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"20:35\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"21:22\",\"distance\":\"21,22\"},{\"route\":\"115\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"22:16\",\"unboardStation\":\"МС-05 ПЪТ 1\",\"unboardTime\":\"0:10\",\"distance\":\"44,63\"},{\"route\":\"105\",\"boardStation\":\"МС-05 ПЪТ 1\",\"boardTime\":\"4:30\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"07:13\",\"distance\":\"44.63\"}]",
+  "additionalInfo" : "[{\"route\":\"105\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"20:35\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"21:22\",\"distance\":\"21,22\"},{\"route\":\"115\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"22:16\",\"unboardStation\":\"МС-05 ПЪТ 1\",\"unboardTime\":\"0:10\",\"distance\":\"44,63\"},{\"route\":\"105\",\"boardStation\":\"МС-05 ПЪТ 1\",\"boardTime\":\"5:05\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"07:13\",\"distance\":\"50,34\"}]",
   "workDuration" : "11:55",
-  "distance" : "#VALUE!",
+  "distance" : "116,19",
   "isHoliday" : false
 }, {
   "id" : 56,
@@ -780,7 +780,7 @@
   "endTime" : "7:05",
   "additionalInfo" : "[{\"route\":\"105\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"20:35\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"21:22\",\"distance\":\"21,22\"},{\"route\":\"115\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"22:16\",\"unboardStation\":\"МС-05 ПЪТ 1\",\"unboardTime\":\"0:10\",\"distance\":\"44,63\"},{\"route\":\"103\",\"boardStation\":\"МС-05 ПЪТ 1\",\"boardTime\":\"4:40\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"06:50\",\"distance\":\"36.73\"}]",
   "workDuration" : "11:30",
-  "distance" : "#VALUE!",
+  "distance" : "102,58",
   "isHoliday" : false
 }, {
   "id" : 57,
@@ -864,7 +864,7 @@
   "endTime" : "23:15",
   "additionalInfo" : "[{\"route\":\"105\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"18:20\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"20:35\",\"distance\":\"58,24\"},{\"route\":\"105\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"21:22\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"23:00\",\"distance\":\"37.02\"}]",
   "workDuration" : "5:55",
-  "distance" : "#VALUE!",
+  "distance" : "95,26",
   "isHoliday" : false
 }, {
   "id" : 63,
@@ -916,9 +916,9 @@
   "boardStation" : "МС-14 ПЪТ 2",
   "boardTime" : "19:24",
   "unboardStation" : "МС-14 ПЪТ 2",
-  "unboardTime" : "23:36",
+  "unboardTime" : "23:37",
   "endTime" : "23:50",
-  "additionalInfo" : "[{\"route\":\"114\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"19:24\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"21:40\",\"distance\":\"58,24\"},{\"route\":\"119\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"22:27\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"23:36\",\"distance\":\"29,12\"}]",
+  "additionalInfo" : "[{\"route\":\"114\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"19:24\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"21:40\",\"distance\":\"58,24\"},{\"route\":\"119\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"22:27\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"23:37\",\"distance\":\"29,12\"}]",
   "workDuration" : "5:25",
   "distance" : "87,36",
   "isHoliday" : false
@@ -960,9 +960,9 @@
   "unboardStation" : "МС-14 ПЪТ 1",
   "unboardTime" : "6:20",
   "endTime" : "6:35",
-  "additionalInfo" : "[{\"route\":\"123\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"20:27\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"21:34\",\"distance\":\"29,12\"},{\"route\":\"105\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"23:00\",\"unboardStation\":\"МС-18 ПЪТ 2\",\"unboardTime\":\"23:56\",\"distance\":\"25,17\"},{\"route\":\"100\",\"boardStation\":\"МС-18 ПЪТ 1\",\"boardTime\":\"05:00\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"6:20\",\"distance\":\"33.07\"}]",
+  "additionalInfo" : "[{\"route\":\"123\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"20:27\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"21:34\",\"distance\":\"29,12\"},{\"route\":\"105\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"23:00\",\"unboardStation\":\"МС-18 ПЪТ 2\",\"unboardTime\":\"23:56\",\"distance\":\"25,17\"},{\"route\":\"100\",\"boardStation\":\"МС-18 ПЪТ 1\",\"boardTime\":\"05:00\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"6:20\",\"distance\":\"33.07\"}]",
   "workDuration" : "11:10",
-  "distance" : "#VALUE!",
+  "distance" : "87,36",
   "isHoliday" : false
 }, {
   "id" : 70,
@@ -974,9 +974,9 @@
   "unboardStation" : "МС-14 ПЪТ 1",
   "unboardTime" : "6:26",
   "endTime" : "6:40",
-  "additionalInfo" : "[{\"route\":\"123\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"20:27\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"21:34\",\"distance\":\"29,12\"},{\"route\":\"105\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"23:00\",\"unboardStation\":\"МС-18 ПЪТ 2\",\"unboardTime\":\"23:56\",\"distance\":\"25,17\"},{\"route\":\"100\",\"boardStation\":\"МС-18 ПЪТ 1\",\"boardTime\":\"05:00\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"6:26\",\"distance\":\"33.07\"}]",
+  "additionalInfo" : "[{\"route\":\"123\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"20:27\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"21:34\",\"distance\":\"29,12\"},{\"route\":\"105\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"23:00\",\"unboardStation\":\"МС-18 ПЪТ 2\",\"unboardTime\":\"23:56\",\"distance\":\"25,17\"},{\"route\":\"100\",\"boardStation\":\"МС-18 ПЪТ 1\",\"boardTime\":\"05:00\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"6:26\",\"distance\":\"33.07\"}]",
   "workDuration" : "11:15",
-  "distance" : "#VALUE!",
+  "distance" : "87,36",
   "isHoliday" : false
 }, {
   "id" : 71,
@@ -990,7 +990,7 @@
   "endTime" : "07:50",
   "additionalInfo" : "[{\"route\":\"108\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"20:53\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"22:04\",\"distance\":\"29,12\"},{\"route\":\"123\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"23:12\",\"unboardStation\":\"МС-18 ПЪТ 2\",\"unboardTime\":\"0:06\",\"distance\":\"25.17\"},{\"route\":\"102\",\"boardStation\":\"МС-18 ПЪТ 1\",\"boardTime\":\"05:09\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"07:37\",\"distance\":\"62,19\"}]",
   "workDuration" : "11:55",
-  "distance" : "#VALUE!",
+  "distance" : "116,48",
   "isHoliday" : false
 }, {
   "id" : 72,
@@ -1004,7 +1004,7 @@
   "endTime" : "6:55",
   "additionalInfo" : "[{\"route\":\"108\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"20:53\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"22:04\",\"distance\":\"29,12\"},{\"route\":\"123\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"23:12\",\"unboardStation\":\"МС-18 ПЪТ 2\",\"unboardTime\":\"0:06\",\"distance\":\"25.17\"},{\"route\":\"102\",\"boardStation\":\"МС-18 ПЪТ 1\",\"boardTime\":\"5:11\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"6:39\",\"distance\":\"33.07\"}]",
   "workDuration" : "11:00",
-  "distance" : "#VALUE!",
+  "distance" : "87,36",
   "isHoliday" : false
 }, {
   "id" : 73,
@@ -1018,7 +1018,7 @@
   "endTime" : "8:00",
   "additionalInfo" : "[{\"route\":\"124\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"21:05\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"22:12\",\"distance\":\"29,12\"},{\"route\":\"124\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"23:04\",\"unboardStation\":\"МС-14 ПЪТ2\",\"unboardTime\":\"0:09\",\"distance\":\"29.12\"},{\"route\":\"107\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"4:30\",\"unboardStation\":\"МС-02 ПЪТ 2\",\"unboardTime\":\"05:19\",\"distance\":\"10.61\"},{\"route\":\"117\",\"boardStation\":\"МС-02 ПЪТ 4\",\"boardTime\":\"05:26\",\"unboardStation\":\"МС-14 ПЪТ 2\",\"unboardTime\":\"6:55\",\"distance\":\"39.73\"}]",
   "workDuration" : "12:00",
-  "distance" : "#VALUE!",
+  "distance" : "108,58",
   "isHoliday" : false
 }, {
   "id" : 74,
@@ -1032,7 +1032,7 @@
   "endTime" : "8:00",
   "additionalInfo" : "[{\"route\":\"124\",\"boardStation\":\"МС-14 ПЪТ 1\",\"boardTime\":\"21:05\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"22:12\",\"distance\":\"29,12\"},{\"route\":\"124\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"23:04\",\"unboardStation\":\"МС-14 ПЪТ2\",\"unboardTime\":\"0:09\",\"distance\":\"29.12\"},{\"route\":\"105\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"4:30\",\"unboardStation\":\"МС-02 ПЪТ 1\",\"unboardTime\":\"05:15\",\"distance\":\"10.61\"},{\"route\":\"108\",\"boardStation\":\"МС-02 ПЪТ 2\",\"boardTime\":\"05:26\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"06:13\",\"distance\":\"18.51\"}]",
   "workDuration" : "12:00",
-  "distance" : "#VALUE!",
+  "distance" : "87,36",
   "isHoliday" : false
 }, {
   "id" : 75,
@@ -1732,7 +1732,7 @@
   "endTime" : "7:10",
   "additionalInfo" : "[{\"route\":\"109\",\"boardStation\":\"МС-14 ПЪТ 2\",\"boardTime\":\"21:54\",\"unboardStation\":\"МС-02 ПЪТ 1\",\"unboardTime\":\"23:56\",\"distance\":\"37.63\"},{\"route\":\"110\",\"boardStation\":\"МС-02 ПЪТ 2\",\"boardTime\":\"4:30\",\"unboardStation\":\"МС-18 ПЪТ 2\",\"unboardTime\":\"5:22\",\"distance\":\"14.56\"},{\"route\":\"109\",\"boardStation\":\"МС-18 ПЪТ 1\",\"boardTime\":\"5:24\",\"unboardStation\":\"МС-14 ПЪТ 1\",\"unboardTime\":\"6:52\",\"distance\":\"33.07\"}]",
   "workDuration" : "10:15",
-  "distance" : "70.7",
+  "distance" : "85.26",
   "isHoliday" : true
 }, {
   "id" : 1043,
@@ -2259,4 +2259,5 @@
     "unboardTime": "",
     "workDuration": "08:00"
   }
- ]
+
+]
